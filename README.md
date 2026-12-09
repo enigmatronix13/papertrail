@@ -2,7 +2,7 @@
 
 <img src="public/papertrail.png" alt="Papertrail folded-paper logo" width="120" />
 
-# Papertrail
+# papertrail
 
 **A quiet place to write. A notebook that stays yours.**
 
