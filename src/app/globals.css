@@ -15,3 +15,34 @@
 @media(max-width:560px){.app-shell{grid-template-columns:minmax(0,1fr)}.sidebar{position:absolute;left:0;top:0;bottom:0;width:min(275px,85vw);z-index:8;box-shadow:10px 0 30px #0002}.notes-panel{display:none}.writing-panel{height:100dvh}.write-actions{height:48px}.editor-column{width:calc(100% - 36px);margin-top:22px}.note-title-input{font-size:29px}.toolbar-select{max-width:72px}.toolbar{gap:0}.editor-topline{margin-bottom:18px}.note-tags-row{position:static;padding:8px 18px 0;order:2}.editor-column{order:3}.write-actions{order:1}.editor-empty h2{font-size:22px}.settings-dialog{padding:18px}.setting-row{gap:10px}.setting-row input[type=range]{width:95px}}
 @media(max-width:560px){.app-shell:not(.has-note) .notes-panel{display:flex;position:absolute;inset:0;z-index:2;border-right:0}.app-shell:not(.has-note) .writing-panel{display:none}}
 .toast-undo{margin-left:8px;padding:4px 6px;background:transparent;border:0;color:var(--accent);font-size:11px;font-weight:600}
+
+/* Resolve inherited text colors inside the selected theme, not on body. */
+.app-shell { color: var(--ink); }
+.app-shell.dark { --ink: #f2eee7; --muted: #c4beb3; --soft: #b5aea2; }
+.dark :is(.search-trigger, .settings-link, .section-head, .tag-nav,
+  .nav-item span, .privacy-note, .eyebrow, .list-tools select, .note-card p,
+  .card-meta, .panel-footer, .empty-list, .breadcrumb, .editor-topline,
+  .save-state, .tool, .toolbar-select, .editor-empty > p, .shortcut-hint,
+  .search-box, .search-hint, .search-result, .setting-row small,
+  .segmented button, .settings-bottom button, .local-data-note,
+  .writing-content blockquote) { color: var(--muted); }
+.dark :is(.empty-list strong, .editor-empty h2) { color: var(--ink); }
+.dark :is(.empty-glyph, .editor-empty-symbol) {
+  background: var(--surface-2);
+  color: var(--muted);
+}
+.dark :is(.new-note-btn, .new-note-btn:hover) {
+  background: var(--surface-2);
+  border-color: #706456;
+  color: var(--ink);
+}
+.dark :is(.new-note-btn kbd, .search-trigger kbd) {
+  background: var(--paper);
+  color: var(--muted);
+}
+.dark .action-buttons .icon-btn.marked { background: var(--surface-2); color: #e4bb94; }
+.dark .export-menu button.danger { color: #f0a99e; }
+.dark .tag-chip { color: #d4cbbb; }
+.dark .writing-content mark { color: #302a20; }
+.dark .writing-content a { color: #e4bb94; }
+.dark .text-action, .dark .toast-undo { color: #e4bb94; }
