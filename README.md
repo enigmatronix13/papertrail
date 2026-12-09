@@ -4,8 +4,6 @@
 
 # papertrail
 
-**A quiet place to write. A notebook that stays yours.**
-
 A lightweight personal notebook with rich text, thoughtful organization, and browser-local storage. No accounts, subscriptions, or backend to configure.
 
 </div>
