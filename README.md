@@ -80,3 +80,17 @@ Deploying the app does not upload or transfer your existing browser-local notes.
 ## License
 
 See [LICENSE](LICENSE).
+
+## Versions and updates
+
+The installed version appears at the bottom of **Settings**. See [CHANGELOG.md](CHANGELOG.md) for release notes and [Git tags](https://github.com/enigmatronix13/papertrail/tags) for the matching source snapshots.
+
+Releases use `MAJOR.MINOR.PATCH`: fixes increment PATCH, new compatible features increment MINOR, and breaking changes increment MAJOR. For each release, update the package version and lockfile together (`npm version <version> --no-git-tag-version`), update the changelog, then commit and tag that commit as `v<version>`.
+
+With Vercel connected to `main`, a push triggers a build. The live production app updates after a successful deployment; a failed build leaves the previous deployment running. Vercel records the Git commit for each deployment. Tags document releases, while the configured production branch controls deployment.
+
+### Writing fonts and lists
+
+Choose from nine writing fonts in **Settings → Writing font**. Lora, Merriweather, Source Serif 4, Inter, and IBM Plex Mono are bundled with the app; the original system-font options remain available. Font preferences persist in this browser.
+
+Use the numbered or bulleted list toolbar buttons to start a list. `Enter` adds the next item, `Tab` nests an item, `Shift+Tab` moves it back, and `Enter` on an empty item exits the list.
