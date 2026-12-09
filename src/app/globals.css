@@ -46,3 +46,8 @@
 .dark .writing-content mark { color: #302a20; }
 .dark .writing-content a { color: #e4bb94; }
 .dark .text-action, .dark .toast-undo { color: #e4bb94; }
+
+/* Keep the original logo's proportions and transparent background. */
+.brand-mark { width: 32px; height: 35px; flex: none; border-radius: 0; background: transparent; }
+.editor-empty-symbol, .dark .editor-empty-symbol { width: 64px; height: 70px; border-radius: 0; background: transparent; }
+.brand-mark img, .editor-empty-symbol img { display: block; width: 100%; height: auto; object-fit: contain; }
