@@ -92,7 +92,7 @@ function WritingEditor({ note, preferences, onUpdate, registerFlush }: { note: N
   return <div className="editor-column" style={{ '--writing-width': `${preferences.width}px`, '--writing-font': writingFontFamily(preferences.font), '--writing-size': `${preferences.fontSize}px` } as React.CSSProperties}>
     <div className="editor-topline"><span className="save-state"><Check size={13}/> {saveLabel}</span><div className="counts">{wc} words <span>·</span> {cc} characters</div></div>
     <input aria-label="Note title" className="note-title-input" value={note.title} placeholder="Untitled note" onChange={e => {markSaving();latest.current(note.id, e.target.value, editor?.getHTML() || note.content);}}/>
-    <Toolbar editor={editor}/><EditorContent editor={editor}/>
+    <Toolbar editor={editor}/><EditorContent className="note-body-scroll" editor={editor}/>
   </div>;
 }
 

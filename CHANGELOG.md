@@ -2,6 +2,14 @@
 
 Versions describe the app, not the IndexedDB schema. A release does not clear existing notes.
 
+## [1.1.1] — 2026-12-10
+
+### Fixed
+
+- Added a proper gutter for ordered-list markers so multi-digit numbers remain fully visible, including in monospace fonts and nested lists.
+- Made the note body scroll independently while the note title, save status, toolbar, and application panels stay fixed. The notes list and navigation retain their own scrolling when needed.
+- Prevented scroll gestures at the ends of a note from moving the whole page.
+
 ## [1.1.0] — 2026-12-09
 
 ### Added
